@@ -1,0 +1,21 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="فروشگاه روغن ارگانیک سید"><title>مدیریت | روغن ارگانیک سید</title><link rel="stylesheet" href="assets/style.css"></head><body>
+<div class="topbar"><div class="container">ارسال سفارش‌ها پس از تأیید موجودی و هماهنگی با فروشگاه</div></div>
+<header class="nav"><div class="container navin">
+<a class="brand" href="index.html"><span class="brandmark">❧</span><span>روغن ارگانیک سید<small style="display:block;font-size:10px;font-weight:400;color:#718075">انتخابی از دل طبیعت</small></span></a>
+<nav class="links"><a href="index.html">خانه</a><a href="shop.html">فروشگاه</a><a href="about.html">درباره ما</a><a href="oil-service.html">ثبت درخواست</a><a href="contact.html">تماس با ما</a></nav>
+<div class="navactions"><a class="iconbtn" href="tracking.html">پیگیری سفارش</a><a class="iconbtn" href="cart.html">سبد خرید <b id="cart-count">0</b></a><button class="mobilemenu" onclick="alert('از پیوندهای پایین صفحه استفاده کنید')">☰</button></div>
+</div></header>
+<main class="container">
+<section class="pagehead"><h1>پنل مدیریت فروشگاه</h1><p class="muted">نسخه نمایشی مدیریت محصولات و سفارش‌ها</p></section>
+<div class="notice">هشدار: این پنل فقط برای پیش‌نمایش است و ورود امن، پایگاه داده و سطح دسترسی واقعی ندارد. پیش از انتشار عمومی باید احراز هویت سمت سرور پیاده‌سازی شود.</div>
+<div class="two" style="margin-top:20px"><div class="panel"><h3>افزودن محصول</h3><div class="field"><label>نام محصول</label><input id="new-name"></div><div class="field"><label>قیمت (تومان)</label><input id="new-price" type="number" min="0"></div><div class="field"><label>موجودی</label><input id="new-stock" type="number" min="0"></div><button onclick="addAdminProduct()">افزودن به فهرست این مرورگر</button></div><div class="panel"><h3>خروجی اطلاعات</h3><p class="muted">اطلاعات نمایشی ذخیره‌شده در مرورگر را می‌توانید به‌صورت JSON دریافت کنید.</p><button class="light" onclick="exportData()">دریافت فایل JSON</button><p class="muted">برای مدیریت واقعی چندکاربره به سرور و پایگاه داده نیاز است.</p></div></div>
+<div class="panel" style="margin-top:20px"><h3>فهرست محصولات</h3><div class="tablewrap"><table><thead><tr><th>محصول</th><th>قیمت</th><th>موجودی</th><th>دسته</th></tr></thead><tbody id="admin-products"></tbody></table></div></div>
+<div class="panel" style="margin-top:20px"><h3>سفارش‌های ثبت‌شده در همین مرورگر</h3><div id="admin-orders"></div></div>
+</main>
+<footer class="footer"><div class="container"><div class="footergrid">
+<div><h3>روغن ارگانیک سید</h3><p>فروشگاه آنلاین روغن‌های منتخب. مشخصات، نوع مصرف و اطلاعات هر محصول پیش از سفارش به‌صورت شفاف ارائه می‌شود.</p></div>
+<div><h3>دسترسی سریع</h3><p><a href="shop.html">فروشگاه محصولات</a></p><p><a href="tracking.html">پیگیری سفارش</a></p><p><a href="about.html">درباره ما</a></p></div>
+<div><h3>ارتباط با ما</h3><p>تلفن: [شماره تماس فروشگاه]</p><p>نشانی: [آدرس فروشگاه]</p><p><a href="contact.html">صفحه تماس</a></p></div>
+</div><div class="copyright">© تمامی حقوق برای روغن ارگانیک سید محفوظ است. · نسخه اولیه قابل توسعه</div></div></footer>
+<script src="assets/app.js"></script>
+</body></html>
