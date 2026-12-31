@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sesame",
+    "name": "روغن کنجد",
+    "category": "خوراکی",
+    "price": 0,
+    "stock": 12,
+    "desc": "روغن کنجد؛ مناسب معرفی در بخش محصولات خوراکی. اطلاعات ترکیبات، روش تولید و شرایط نگهداری را پیش از انتشار تکمیل کنید.",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=85",
+    "note": "اطلاعات تغذیه‌ای و مجوزهای محصول باید توسط فروشنده تأیید شود."
+  },
+  {
+    "id": "black-seed",
+    "name": "روغن سیاه‌دانه",
+    "category": "گیاهی",
+    "price": 0,
+    "stock": 8,
+    "desc": "روغن سیاه‌دانه با صفحه اختصاصی برای نمایش مشخصات، بسته‌بندی و اطلاعات تأییدشده محصول.",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85",
+    "note": "از درج ادعاهای درمانی تأییدنشده خودداری کنید."
+  },
+  {
+    "id": "pain-relief",
+    "name": "روغن ضد درد",
+    "category": "موضعی",
+    "price": 0,
+    "stock": 5,
+    "desc": "محصول موضعی؛ ترکیبات دقیق، هشدارها و شیوه مصرف باید مطابق برچسب و مجوز معتبر درج شود.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
+    "note": "این عنوان به‌تنهایی اثبات‌کننده اثر درمانی نیست."
+  },
+  {
+    "id": "sweet-almond",
+    "name": "روغن بادام شیرین",
+    "category": "گیاهی",
+    "price": 0,
+    "stock": 9,
+    "desc": "برای معرفی مشخصات واقعی محصول، نوع مصرف و بسته‌بندی اطلاعات تکمیلی اضافه کنید.",
+    "image": "https://images.unsplash.com/photo-1603905179139-d4a5a9f0f1a7?auto=format&fit=crop&w=900&q=85",
+    "note": "حساسیت‌های احتمالی و موارد احتیاط روی برچسب ذکر شود."
+  },
+  {
+    "id": "olive",
+    "name": "روغن زیتون",
+    "category": "خوراکی",
+    "price": 0,
+    "stock": 10,
+    "desc": "صفحه معرفی روغن زیتون با امکان نمایش نوع، حجم، مبدأ و مشخصات تأییدشده.",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=85",
+    "note": "نوع روغن و مناسب‌بودن برای مصرف خوراکی باید روشن باشد."
+  },
+  {
+    "id": "coconut",
+    "name": "روغن نارگیل",
+    "category": "گیاهی",
+    "price": 0,
+    "stock": 6,
+    "desc": "صفحه معرفی روغن نارگیل با اطلاعات بسته‌بندی و کاربردهای درج‌شده توسط تولیدکننده.",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85",
+    "note": "نوع خوراکی یا آرایشی بودن مشخص شود."
+  },
+  {
+    "id": "bitter-almond",
+    "name": "روغن بادام تلخ",
+    "category": "غیرخوراکی",
+    "price": 0,
+    "stock": 3,
+    "desc": "این محصول تا زمان تأیید ترکیبات، خلوص، هشدارها و مجوزهای لازم صرفاً با اطلاعات رسمی سازنده معرفی شود.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
+    "note": "برای مصرف خوراکی معرفی نشود؛ ترکیبات و ایمنی باید توسط مرجع معتبر بررسی شود."
+  },
+  {
+    "id": "canola",
+    "name": "روغن کانولا",
+    "category": "خوراکی",
+    "price": 0,
+    "stock": 7,
+    "desc": "مشخصات محصول، حجم، تاریخ تولید و اطلاعات تغذیه‌ای را تکمیل کنید.",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=85",
+    "note": "اطلاعات واقعی تولیدکننده درج شود."
+  },
+  {
+    "id": "clove",
+    "name": "روغن میخک",
+    "category": "گیاهی",
+    "price": 0,
+    "stock": 4,
+    "desc": "معرفی محصول با درج دقیق غلظت، نوع مصرف و هشدارهای تأییدشده.",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85",
+    "note": "روغن‌های اسانسی ممکن است غلیظ باشند؛ از توصیه مصرف بدون برچسب معتبر خودداری شود."
+  },
+  {
+    "id": "colocynth",
+    "name": "روغن حنظل",
+    "category": "غیرخوراکی",
+    "price": 0,
+    "stock": 2,
+    "desc": "اطلاعات این محصول باید صرفاً مطابق مشخصات و مجوز معتبر سازنده ارائه شود.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
+    "note": "برای مصرف خوراکی یا درمان بیماری توصیه نشود."
+  },
+  {
+    "id": "rosemary",
+    "name": "روغن رزماری",
+    "category": "گیاهی",
+    "price": 0,
+    "stock": 6,
+    "desc": "صفحه معرفی با مشخصات ترکیب، حجم و دستور درج‌شده روی بسته‌بندی.",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85",
+    "note": "نوع روغن و غلظت آن مشخص شود."
+  },
+  {
+    "id": "fennel",
+    "name": "روغن رازیانه",
+    "category": "گیاهی",
+    "price": 0,
+    "stock": 4,
+    "desc": "اطلاعات محصول و هشدارهای رسمی تولیدکننده در این بخش نمایش داده می‌شود.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
+    "note": "موارد احتیاط و محدودیت‌های مصرف باید از منبع معتبر درج شود."
+  }
+]
